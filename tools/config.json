@@ -1,0 +1,33 @@
+{
+ "n": 5107,
+ "name": "Racing Games Chronicler",
+ "function": "racing games chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#8be9fd",
+ "layout": "track",
+ "port": 51070,
+ "defaults": [
+  26.0,
+  6.5,
+  3.0,
+  7.0
+ ],
+ "result": [
+  19.5,
+  2.79,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (races)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 88 q38-52 76-64 M22 102 q44-40 84-44\" fill=\"none\" stroke=\"#8be9fd\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M34 84 l10 6 M54 68 l10 6 M74 54 l10 5\" stroke=\"#8be9fd\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"34\" r=\"9\" fill=\"none\" stroke=\"#8be9fd\" stroke-width=\"6\"/></svg>"
+}
